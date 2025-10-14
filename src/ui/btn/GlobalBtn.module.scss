@@ -1,0 +1,105 @@
+.btn {
+  padding: 15px 25px;
+  background: linear-gradient(90deg, #0a8791 0%, #0ac3d1 100%);
+  border-radius: 13px;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+
+  &:hover {
+    opacity: 0.94;
+  }
+
+  &:active {
+    opacity: 0.8;
+    transition: opacity 0.1s ease;
+  }
+
+  .icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+  }
+}
+
+@media (max-width: 1200px) {
+  .btn {
+    padding: 14px 23px;
+    font-size: 17px;
+    line-height: 21px;
+    gap: 11px;
+
+    .icon {
+      width: 21px;
+      height: 21px;
+    }
+  }
+}
+
+@media (max-width: 992px) {
+  .btn {
+    padding: 13px 21px;
+    font-size: 16px;
+    line-height: 20px;
+    border-radius: 12px;
+    gap: 10px;
+
+    .icon {
+      width: 20px;
+      height: 20px;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .btn {
+    padding: 12px 19px;
+    font-size: 15px;
+    line-height: 19px;
+    border-radius: 11px;
+    gap: 9px;
+
+    .icon {
+      width: 19px;
+      height: 19px;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .btn {
+    padding: 11px 17px;
+    font-size: 14px;
+    line-height: 18px;
+    border-radius: 10px;
+    gap: 8px;
+
+    .icon {
+      width: 18px;
+      height: 18px;
+    }
+  }
+}
+
+@media (max-width: 400px) {
+  .btn {
+    padding: 5px 10px;
+    font-size: 13px;
+    line-height: 17px;
+    border-radius: 9px;
+    gap: 7px;
+
+    .icon {
+      width: 17px;
+      height: 17px;
+    }
+  }
+}

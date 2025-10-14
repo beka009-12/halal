@@ -25,7 +25,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body
+        cz-shortcut-listen="true"
+        className={`${geistSans.variable} ${geistMono.variable}`}
+      >
         <LayoutClient>{children}</LayoutClient>
       </body>
     </html>
